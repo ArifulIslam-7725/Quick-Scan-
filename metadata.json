@@ -1,0 +1,6 @@
+{
+  "name": "QuickScan PDF",
+  "description": "Android-friendly document scanner with automatic edge detection, perspective crop, CamScanner filters, and intelligent target-size PDF compression.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
